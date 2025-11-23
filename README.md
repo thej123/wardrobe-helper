@@ -162,8 +162,31 @@ cd mobile
 npm start
 ```
 
+### Running Mobile App when caches issues
+```bash
+cd mobile
+npx expo start -c
+```
+
 ### Database Migrations
 Add new migrations in `backend/supabase/migrations/` and run them in Supabase SQL Editor.
+
+#### For local prototype running
+PRE-STEP: Create .env folder in backend and mobile folder. Add the API keys to it
+
+1. Need to run the backend server in a laptop that is connected to the common wifi in the home
+2. Run the below command from the backend folder
+```
+uvicorn main:app --reload --host 0.0.0.0 --port 8000
+```
+3. Run the below command from the mobile folder
+```
+npm start -- --tunnel
+```
+4. Scan the QR code that appears in the terminal
+
+PS: Once the QR is scanned and compiled on your phone, you can stop the npm. Only need the backend server running.
+
 
 ## Tech Stack
 

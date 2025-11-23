@@ -1,0 +1,32 @@
+{
+  "name": "wardrobe-helper-mobile",
+  "version": "1.0.0",
+  "main": "expo/AppEntry.js",
+  "scripts": {
+    "start": "ulimit -n 10240 && expo start",
+    "android": "ulimit -n 10240 && expo start --android",
+    "ios": "ulimit -n 10240 && expo start --ios",
+    "web": "ulimit -n 10240 && expo start --web"
+  },
+  "dependencies": {
+    "@react-navigation/bottom-tabs": "^6.5.11",
+    "@react-navigation/native": "^6.1.9",
+    "@react-navigation/native-stack": "^6.9.17",
+    "@supabase/supabase-js": "^2.39.0",
+    "axios": "^1.6.2",
+    "expo": "~54.0.0",
+    "expo-image-picker": "~17.0.8",
+    "expo-secure-store": "~15.0.7",
+    "expo-status-bar": "~3.0.8",
+    "react": "^19.1.0",
+    "react-native": "^0.81.5",
+    "react-native-safe-area-context": "~5.6.0",
+    "react-native-screens": "~4.16.0"
+  },
+  "devDependencies": {
+    "@babel/core": "^7.20.0",
+    "@types/react": "~19.1.10",
+    "typescript": "~5.9.2"
+  },
+  "private": true
+}

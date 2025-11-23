@@ -1,0 +1,37 @@
+{
+  "expo": {
+    "name": "Wardrobe Helper",
+    "slug": "wardrobe-helper",
+    "version": "1.0.0",
+    "sdkVersion": "54.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.wardrobehelper.app"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#ffffff"
+      },
+      "package": "com.wardrobehelper.app"
+    },
+    "plugins": [
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "The app accesses your photos to add clothing items to your wardrobe.",
+          "cameraPermission": "The app accesses your camera to take photos of clothing items."
+        }
+      ],
+      "expo-secure-store"
+    ]
+  }
+}
